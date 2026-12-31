@@ -8422,6 +8422,685 @@
       "voice": "zh-CN-XiaoxiaoNeural",
       "rate": "+0%",
       "bytes": 17280
+    },
+    "hsk5-1204": {
+      "file": "hsk5-1204.mp3",
+      "signature": "a8f0d2b76b531c4d6894f79ca00758aec4896870b57007ec5db30e21714e3061",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14832
+    },
+    "hsk5-1205": {
+      "file": "hsk5-1205.mp3",
+      "signature": "ad6cfc95f826596fd8be632bbc1fc779674a32c4f44effe16785f73a6f8154b1",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13824
+    },
+    "hsk5-1206": {
+      "file": "hsk5-1206.mp3",
+      "signature": "6706d30aaf3411e8189dea44239c28c511d2e5f7b286b6714889e3249538d278",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13536
+    },
+    "hsk5-1207": {
+      "file": "hsk5-1207.mp3",
+      "signature": "99d1b5b699f6c5faa232ed6c4c90d511c3a743248c0f95007c501e95df67bff4",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 17568
+    },
+    "hsk5-1208": {
+      "file": "hsk5-1208.mp3",
+      "signature": "05540dcb473d2aed53d4c05d81ce96cf4a9af2e6bcdf6df828752862e1a91a4b",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11376
+    },
+    "hsk5-1209": {
+      "file": "hsk5-1209.mp3",
+      "signature": "f83db63c1605976fe6a416b2a520c6897b36d7fd85b15c4561a45d3bdd88c88b",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12528
+    },
+    "hsk5-1210": {
+      "file": "hsk5-1210.mp3",
+      "signature": "79f9b62bd261fb189355663a4dc07b03d783b6490137706e8c8fa89f61f07b3f",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12960
+    },
+    "hsk5-1211": {
+      "file": "hsk5-1211.mp3",
+      "signature": "e38ec919d1dd0a92afc5d83c9c6ee9f9527ee00983668bc8b9abb8c9cd698459",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12096
+    },
+    "hsk5-1212": {
+      "file": "hsk5-1212.mp3",
+      "signature": "7f14c5efc8510a5b8c422601f13339851abb2868faf461f80583ae6a349a9ff2",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14400
+    },
+    "hsk5-1213": {
+      "file": "hsk5-1213.mp3",
+      "signature": "4619dafdc08db13c5ee7270bf58a31dc63a3e9addd7e394aaef3224db28f42ee",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13392
+    },
+    "hsk5-1214": {
+      "file": "hsk5-1214.mp3",
+      "signature": "b68b846f5552b3d2a0a08261614e99daa8775995067f10011e2fc95ab71de79e",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11808
+    },
+    "hsk5-1215": {
+      "file": "hsk5-1215.mp3",
+      "signature": "740a08a7d1125cfd19b90f96cf542cff404c2000c29519f29559904aea2e3180",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11520
+    },
+    "hsk5-1216": {
+      "file": "hsk5-1216.mp3",
+      "signature": "7fbd8fac227afb96478d066593c367c2efec1e922d4bdad5b05b26a3c95c9139",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11952
+    },
+    "hsk5-1217": {
+      "file": "hsk5-1217.mp3",
+      "signature": "43c3e91b96fbc553af246c9f00df5ee7db6c2b9bfd9f46bc74eb999644c86a53",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12816
+    },
+    "hsk5-1218": {
+      "file": "hsk5-1218.mp3",
+      "signature": "b67793839d2362b9924f267fbc92d4365780b002a34e2d7a3c72ebf3200722ab",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 18000
+    },
+    "hsk5-1219": {
+      "file": "hsk5-1219.mp3",
+      "signature": "7060857425d52b4c10c5e51bfc79039ef94be93babddf3eb43e10d2954b6e444",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15840
+    },
+    "hsk5-1220": {
+      "file": "hsk5-1220.mp3",
+      "signature": "96e98634d817c5b42f07f7efc65d1c8e995040428703e6d3c117d654d02e9c40",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14688
+    },
+    "hsk5-1221": {
+      "file": "hsk5-1221.mp3",
+      "signature": "a7eceb82ebd520bc4ee46943ada0a488efe426553376f2cb9dc30bab1cdf3d59",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15408
+    },
+    "hsk5-1222": {
+      "file": "hsk5-1222.mp3",
+      "signature": "42ec78479843292ed35f302c470d7c86ce06c3886c60eac57ab9c2e540624453",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14832
+    },
+    "hsk5-1223": {
+      "file": "hsk5-1223.mp3",
+      "signature": "97e32694c863f05b07c1cbd7cd74a72bf9125e53869bb3adb62d5d527d099ee1",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15408
+    },
+    "hsk5-1224": {
+      "file": "hsk5-1224.mp3",
+      "signature": "154fd7baf5967ea718b782aba19894ab1dcfaf2a87b99aa93774170ab986749c",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14688
+    },
+    "hsk5-1225": {
+      "file": "hsk5-1225.mp3",
+      "signature": "158045688acfe288a393430b7ba0070c9023b5d44728136dbe037b77fabdc34d",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12672
+    },
+    "hsk5-1226": {
+      "file": "hsk5-1226.mp3",
+      "signature": "b7378ad29eed316ea59e35f3265a25984d98729fdcb912381ee119397972eafd",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 19440
+    },
+    "hsk5-1227": {
+      "file": "hsk5-1227.mp3",
+      "signature": "1f50f47d6312e40bc46548f4c34c477cbb33bf8fa338cf09f9e698574d770318",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11232
+    },
+    "hsk5-1228": {
+      "file": "hsk5-1228.mp3",
+      "signature": "620642126b471b1f33e76510bf6dab7a78e61ddea23d68b56c0071b2ff970bfc",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14256
+    },
+    "hsk5-1229": {
+      "file": "hsk5-1229.mp3",
+      "signature": "aaed6dab962e336857224d13ca656875fbe350a1e6047c885266bd0a4e301958",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15552
+    },
+    "hsk5-1230": {
+      "file": "hsk5-1230.mp3",
+      "signature": "65ffcabc3104b41826c9e931e9f6a413f55b93ef04f63ae54e9a9690f42207b8",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 16416
+    },
+    "hsk5-1231": {
+      "file": "hsk5-1231.mp3",
+      "signature": "2bce1ccd40051895dbffb42788afae40823f12809d437680c7d7c35db25ea574",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15552
+    },
+    "hsk5-1232": {
+      "file": "hsk5-1232.mp3",
+      "signature": "5110ec7d5b9374a138089547c645df426e6871e5a04feec4515086e2ae06533b",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 16128
+    },
+    "hsk5-1233": {
+      "file": "hsk5-1233.mp3",
+      "signature": "a6063660fad25cede48465be2df56c25bb36c53164cb5232a39b277e4f9e3dea",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14544
+    },
+    "hsk5-1234": {
+      "file": "hsk5-1234.mp3",
+      "signature": "350a3fddaa85f3efe07b06def0e4a355664d87c0d6045440b7d879ea170bcb0d",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13392
+    },
+    "hsk5-1235": {
+      "file": "hsk5-1235.mp3",
+      "signature": "f9bae25ef7810c422b63a2e30b1c8afd69d14fe2de04a681478ca80f61c8ac7f",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14832
+    },
+    "hsk5-1236": {
+      "file": "hsk5-1236.mp3",
+      "signature": "92ba6fe0564ea39efd3056a2e4bdfb9eb0ab22ad856d635e0648959d3c926c8b",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13104
+    },
+    "hsk5-1237": {
+      "file": "hsk5-1237.mp3",
+      "signature": "1cfb67343a6c7a214370e32b40387f034aab5ae379aa347c56cb7b66cb134202",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12096
+    },
+    "hsk5-1238": {
+      "file": "hsk5-1238.mp3",
+      "signature": "7dfc48f1f4b7e67cd9a9ea027f7b2c34c526c35535d5554ea1f3ae9b2ae6baf2",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 17856
+    },
+    "hsk5-1239": {
+      "file": "hsk5-1239.mp3",
+      "signature": "f86612751cac12604c4292d744624103468694e47bbdcad0f4dc0a4f3f418fe9",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12672
+    },
+    "hsk5-1240": {
+      "file": "hsk5-1240.mp3",
+      "signature": "93e724a8f177ca988deef4eefd13b88667bc8313ba61f6bc3b7f12ec61b2d746",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13248
+    },
+    "hsk5-1241": {
+      "file": "hsk5-1241.mp3",
+      "signature": "78b8a6583455106b2bdb786d2bff0066df6b6844f4549ee5a76fca143e3c93e8",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12384
+    },
+    "hsk5-1242": {
+      "file": "hsk5-1242.mp3",
+      "signature": "0edfbd8062aad84be6a9c8a27aca4144e8b0e4a157ae3d2d870e3bc2cddb3620",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13248
+    },
+    "hsk5-1243": {
+      "file": "hsk5-1243.mp3",
+      "signature": "557851b0715fbcb59b9c5b9c07976d8d3d80d392383ea546beea491f2a442219",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15408
+    },
+    "hsk5-1244": {
+      "file": "hsk5-1244.mp3",
+      "signature": "3b8b931ff58cb65e0c431069db885eff57c1b8902ac3a86d28c8f27b2127bbd9",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13824
+    },
+    "hsk5-1245": {
+      "file": "hsk5-1245.mp3",
+      "signature": "48a408e8a7508b04a4017144b11a32c156a3db32c320ea77ff71fa0c47e38243",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13392
+    },
+    "hsk5-1246": {
+      "file": "hsk5-1246.mp3",
+      "signature": "e013f141836e747b21ab468683c463702415e0fb6235b0c80f46bcd24227c1b1",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15552
+    },
+    "hsk5-1247": {
+      "file": "hsk5-1247.mp3",
+      "signature": "a695df6bc3d8a9b8d5868841094b9a9a3ff3022e5772be508117c913e8e88a1e",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15264
+    },
+    "hsk5-1248": {
+      "file": "hsk5-1248.mp3",
+      "signature": "785d4d4c67acf264e680051ed755c2130a5934bd90fd432867ec92d65de20178",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12096
+    },
+    "hsk5-1249": {
+      "file": "hsk5-1249.mp3",
+      "signature": "f6a551ffe90ca0e92d6f75a3a2612a086316b5c588fc6e630ec194798c2f01d4",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 18864
+    },
+    "hsk5-1250": {
+      "file": "hsk5-1250.mp3",
+      "signature": "77ca631f991ad7a230d95e670fc0759cd82adc3c15e84b704882aa552326deae",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15984
+    },
+    "hsk5-1251": {
+      "file": "hsk5-1251.mp3",
+      "signature": "b01e5d50b3797dfbf5732e2397dc2ee889c393e93c02e2cb86c221f9aa3b37aa",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11376
+    },
+    "hsk5-1252": {
+      "file": "hsk5-1252.mp3",
+      "signature": "58df0a317b810484fbf6e87a5d4d3390fb74b60d270754ef42af245db711421e",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11232
+    },
+    "hsk5-1253": {
+      "file": "hsk5-1253.mp3",
+      "signature": "7ef5d4eff2bed5950379661074d383f80d9d6c98cefa48cf68cf496c844f2999",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15696
+    },
+    "hsk5-1254": {
+      "file": "hsk5-1254.mp3",
+      "signature": "1b0fa77a86aec7d21ed1337b02ec8a3c468a26aa1da3911377d530eac0c89d5f",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13248
+    },
+    "hsk5-1255": {
+      "file": "hsk5-1255.mp3",
+      "signature": "412ef33c182e052be8e55e5d34c4e02697f9072da54420faa6d8e40ba05cc04b",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11232
+    },
+    "hsk5-1256": {
+      "file": "hsk5-1256.mp3",
+      "signature": "1a284e3d16d7596ed6a0c6f0bc67f1c4df70116218e86d75d93c0149ff2f787f",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 18576
+    },
+    "hsk5-1257": {
+      "file": "hsk5-1257.mp3",
+      "signature": "961465bfe671a2702965d207caa5c962394660e42916bfc3ce20ca9459639ee8",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14400
+    },
+    "hsk5-1258": {
+      "file": "hsk5-1258.mp3",
+      "signature": "bc41b17f057cef5fb087f0338453715383c6838e15de517fe85a6c9d2ca96d8b",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15264
+    },
+    "hsk5-1259": {
+      "file": "hsk5-1259.mp3",
+      "signature": "ac355d1fa121670b08b6e14465dfc2358a2c6cc181bdc444c88bc9172499cb49",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 17856
+    },
+    "hsk5-1260": {
+      "file": "hsk5-1260.mp3",
+      "signature": "91878d3a2f5710148d86fed6b5e77a9fa2bbcf2fb303d390734a34171953dbc5",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14976
+    },
+    "hsk5-1261": {
+      "file": "hsk5-1261.mp3",
+      "signature": "971e1521fa0b69debb4fc8f8d9053973da69e877d68a1ad4480c89862880cde9",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14544
+    },
+    "hsk5-1262": {
+      "file": "hsk5-1262.mp3",
+      "signature": "b7c0324f0b7db20d1368ba330315c0340891ef70a2f4d327d07c29e608cba625",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13248
+    },
+    "hsk5-1263": {
+      "file": "hsk5-1263.mp3",
+      "signature": "c3aa71fa1b7a1aea29b49a8af3ba550ca16572adca436780d3980a8b3fa85e6a",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14688
+    },
+    "hsk5-1264": {
+      "file": "hsk5-1264.mp3",
+      "signature": "45bb4b5187fb335e05cfe0063b15021f711c7bf03f1ae92756374d218a0a9a6f",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11232
+    },
+    "hsk5-1265": {
+      "file": "hsk5-1265.mp3",
+      "signature": "07510838eb649bd5e92fe072d205854002e95481fee6e132141cd35606ece086",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13392
+    },
+    "hsk5-1266": {
+      "file": "hsk5-1266.mp3",
+      "signature": "ed2d2d829c867e3c39a4454cd4f60325c5f2f9a9ba6e3e8d794da34e1113c451",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 16272
+    },
+    "hsk5-1267": {
+      "file": "hsk5-1267.mp3",
+      "signature": "0b3733166ca73d9f19c1ade099b5e3c87f32f49734c685511caaf9fedb523da7",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13248
+    },
+    "hsk5-1268": {
+      "file": "hsk5-1268.mp3",
+      "signature": "3d31b674c4edac47b886515a3a558dd9a587f13d685e45974e449f6c2fe2b7ed",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12528
+    },
+    "hsk5-1269": {
+      "file": "hsk5-1269.mp3",
+      "signature": "db5a20aff98ca36f882cf035cd73fba9fc01ecd1719cd01d97385c8757478d98",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14400
+    },
+    "hsk5-1270": {
+      "file": "hsk5-1270.mp3",
+      "signature": "2f88e999c308ea528995890363ff6605a4be9ad0aa7a3743d173477caab30f37",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15984
+    },
+    "hsk5-1271": {
+      "file": "hsk5-1271.mp3",
+      "signature": "8dc53184ba35b5bf54b8430480f1dcc1815b928334d442e091248cd85515549c",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13968
+    },
+    "hsk5-1272": {
+      "file": "hsk5-1272.mp3",
+      "signature": "a8a0db9c2bdfaf31cd0c84155cf02aac2084b1a19e1df6d894c1c99e98ebb5b8",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13392
+    },
+    "hsk5-1273": {
+      "file": "hsk5-1273.mp3",
+      "signature": "a245c5a1b8db631ef5360493c46b1a8a199aa71f691b0863fa44b43687171b3d",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 24048
+    },
+    "hsk5-1274": {
+      "file": "hsk5-1274.mp3",
+      "signature": "4883ab591dd3e979ebb369dad936582a595d022e653ca25b2e8798dcf92dedd9",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13968
+    },
+    "hsk5-1275": {
+      "file": "hsk5-1275.mp3",
+      "signature": "574fd2538e8b6855f1b7d182f570db51610ae79a1eb05b3994aaddeae0d701c2",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14112
+    },
+    "hsk5-1276": {
+      "file": "hsk5-1276.mp3",
+      "signature": "055baa674add8d4e1584683fc90488bf0fd05195512a731d30ff91a48c3c5de3",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14256
+    },
+    "hsk5-1277": {
+      "file": "hsk5-1277.mp3",
+      "signature": "10825fde65d4b77b59c280cbf4ac7fcc9f3cafe7756302cfa475321f09b28f8d",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12528
+    },
+    "hsk5-1278": {
+      "file": "hsk5-1278.mp3",
+      "signature": "f5d2ba9b17e027cf9b00d590d4c83b0d86813b3f333e654fb5508444be04b3fa",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 16128
+    },
+    "hsk5-1279": {
+      "file": "hsk5-1279.mp3",
+      "signature": "2efffe2914e8f3a561814661f066fd6f9d9a80f9153e54882c8dd9f1a205231b",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11232
+    },
+    "hsk5-1280": {
+      "file": "hsk5-1280.mp3",
+      "signature": "1aa85a62c31e44aa1ddb409880c7a3423939dc4dd9e55fad8703e89bee46cce2",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13248
+    },
+    "hsk5-1281": {
+      "file": "hsk5-1281.mp3",
+      "signature": "6abc04ae567e2d40349d0c3a8dcb917f964f6208106afb73fa2aeff8fe469630",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15552
+    },
+    "hsk5-1282": {
+      "file": "hsk5-1282.mp3",
+      "signature": "bd40161c1a978099364806c1607b5e9b2ff46e4d7a9885c92ca071a678db5287",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13824
+    },
+    "hsk5-1283": {
+      "file": "hsk5-1283.mp3",
+      "signature": "be4de6237ad0f33b5680ec3a75416c33ef693148b9e018eb84a72449ff85358c",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14256
+    },
+    "hsk5-1284": {
+      "file": "hsk5-1284.mp3",
+      "signature": "45f0effe1d7f505d6a8038cb8ae7233b2ff8dccf0cdd4136113d2fcfcc10c1a6",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 16704
+    },
+    "hsk5-1285": {
+      "file": "hsk5-1285.mp3",
+      "signature": "d9e9abd13c406f98dcd83eaa8ac41907359d4505acbb6fc3834e02a7ff153033",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13104
+    },
+    "hsk5-1286": {
+      "file": "hsk5-1286.mp3",
+      "signature": "f84696cc51b502d0eb36048034953694d11fc576c4621842c8240574fea466eb",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12816
+    },
+    "hsk5-1287": {
+      "file": "hsk5-1287.mp3",
+      "signature": "2c84c728c95a295284556684619ed5874e3d2fcdb14cc8311be4feaed3da3f4f",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 20304
+    },
+    "hsk5-1288": {
+      "file": "hsk5-1288.mp3",
+      "signature": "d25828af7206896025bf89e78d9addb81f3659f50d40b8ed894c96e5294e4595",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13248
+    },
+    "hsk5-1289": {
+      "file": "hsk5-1289.mp3",
+      "signature": "e2e6d4897361bd766757889ebdad5eb1d393d4463fbf97ecf1d1ef1169c83d98",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13104
+    },
+    "hsk5-1290": {
+      "file": "hsk5-1290.mp3",
+      "signature": "a6e55f5aebccde0a800858aa45434930bfb3e42ba8975bf9522cc2d8f2ef818f",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 16704
+    },
+    "hsk5-1291": {
+      "file": "hsk5-1291.mp3",
+      "signature": "a773981ae30fa359df52976d82866883a843f3be64a414ca6fe234c9686bd290",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12240
+    },
+    "hsk5-1292": {
+      "file": "hsk5-1292.mp3",
+      "signature": "6a79250a7d23dd172f3a9dafb7997e4e116f91a22ac04f5df98451e76d20436e",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14112
+    },
+    "hsk5-1293": {
+      "file": "hsk5-1293.mp3",
+      "signature": "0e4ac3a88820cf8e7b8a1e34263c8fcdb38f19ab7dfd9d010fdc9ea36605b0d8",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14544
+    },
+    "hsk5-1294": {
+      "file": "hsk5-1294.mp3",
+      "signature": "1815963e7c1b3e565ebe8f05fc8924af27acd11bb142afc49b0ef0ef4ad931de",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11520
+    },
+    "hsk5-1295": {
+      "file": "hsk5-1295.mp3",
+      "signature": "3b9974a57f257d07e74ec5c85de38d5e8e38bc45b635212769ec4d68594bc986",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15696
+    },
+    "hsk5-1296": {
+      "file": "hsk5-1296.mp3",
+      "signature": "be454038233e49fdbd6b29dbc45edc22dd248ee51ece029a442cd6bc45145606",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 14544
+    },
+    "hsk5-1297": {
+      "file": "hsk5-1297.mp3",
+      "signature": "58a213a3215ff6a2dcfafe8128f7f07060c217fc30752d3811042cca5bca25f6",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13680
+    },
+    "hsk5-1298": {
+      "file": "hsk5-1298.mp3",
+      "signature": "5bc2bca66dd58de49c28026bd4386115a2d6ace7769728d14d5fe4099c8f2d27",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15408
+    },
+    "hsk5-1299": {
+      "file": "hsk5-1299.mp3",
+      "signature": "109c2d64e8647c6c5dbccbbd1d7298adae06e52d473504dcd1ae1c05427f4000",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 15984
+    },
+    "hsk5-1300": {
+      "file": "hsk5-1300.mp3",
+      "signature": "1f32bb3d611143866aa73b709fca9cb94057f82c9c6a25fc60ff51de21e738c4",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11232
     }
   }
 }
