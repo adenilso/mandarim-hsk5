@@ -1,0 +1,12 @@
+'use strict';
+const SCOPE=new URL(self.registration.scope), BASE=SCOPE.pathname;
+const PREFIX='mandarim-hsk5-shell:'+BASE+':', SHELL=PREFIX+'v1', AUDIO='mandarim-hsk5-audio:'+BASE;
+const SHELL_FILES=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+self.addEventListener('install',e=>e.waitUntil((async()=>{const cache=await caches.open(SHELL);await cache.addAll(SHELL_FILES);await self.skipWaiting();})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==SHELL)await caches.delete(k);await self.clients.claim();})()));
+function partial(request,response){const range=request.headers.get('range');if(!range)return response;return response.arrayBuffer().then(buf=>{const n=buf.byteLength,m=/^bytes=(\d*)-(\d*)$/.exec(range);if(!m||(!m[1]&&!m[2]))return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+n}});let start=m[1]?Number(m[1]):Math.max(0,n-Number(m[2])),end=m[1]&&m[2]?Math.min(n-1,Number(m[2])):n-1;if(start>end||start>=n)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+n}});return new Response(buf.slice(start,end+1),{status:206,headers:{'Content-Type':response.headers.get('Content-Type')||'audio/mpeg','Content-Range':'bytes '+start+'-'+end+'/'+n,'Content-Length':end-start+1,'Accept-Ranges':'bytes'}});});}
+self.addEventListener('fetch',e=>{const req=e.request,u=new URL(req.url);if(req.method!=='GET'||u.origin!==SCOPE.origin||!u.pathname.startsWith(BASE))return;
+ if(u.pathname.startsWith(BASE+'audio/')&&u.pathname.endsWith('.mp3')){e.respondWith((async()=>{const c=await caches.open(AUDIO),key=new Request(u.href),hit=await c.match(key);if(hit)return partial(req,hit);try{let r=await fetch(key);if(r.ok&&r.status===200&&/audio|octet-stream/i.test(r.headers.get('Content-Type')||'')){await c.put(key,r.clone());return partial(req,r);}return r;}catch(err){return new Response(null,{status:503});}})());return;}
+ if(req.mode==='navigate'){e.respondWith((async()=>{const c=await caches.open(SHELL);try{let r=await fetch(req);if(r.ok)await c.put(new URL('./index.html',SCOPE).href,r.clone());return r;}catch(e){return await c.match(new URL('./index.html',SCOPE).href)||new Response('Jogo ainda não carregado.',{status:503});}})());return;}
+ if(SHELL_FILES.some(f=>new URL(f,SCOPE).pathname===u.pathname))e.respondWith((async()=>{const c=await caches.open(SHELL);try{let r=await fetch(req);if(r.ok)await c.put(req,r.clone());return r;}catch(e){return await c.match(req)||new Response(null,{status:503});}})());
+});

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "kind": "frases",
+  "files": {
+    "hsk5-0001": {
+      "file": "hsk5-0001.mp3",
+      "signature": "9a033d00d25ee964ba1ee942a870032455d5e468134d5a57f6db074c700755d3",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13824
+    },
+    "hsk5-0002": {
+      "file": "hsk5-0002.mp3",
+      "signature": "560eeaf3ca75665c3854640f98882dac59ab02525b4f776f491631a166ccd20f",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11232
+    },
+    "hsk5-0003": {
+      "file": "hsk5-0003.mp3",
+      "signature": "68d4207ff7cbafb4f03b56d6496ec134f36ce00b6a9edf50763b8e1128d6a288",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12672
+    },
+    "hsk5-0004": {
+      "file": "hsk5-0004.mp3",
+      "signature": "bef5305af3ff01ba2e548a27216a2e881a64ab883b510efbec6061b4a4b67478",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 12096
+    },
+    "hsk5-0005": {
+      "file": "hsk5-0005.mp3",
+      "signature": "581eace104fc96cf101e0246bcf28208404724685c5c8a7e444c2006e521496e",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 11232
+    },
+    "hsk5-0006": {
+      "file": "hsk5-0006.mp3",
+      "signature": "5e7e551d88f797641ed546d52963863bf7a477c21a79f7b396efb89f9540b9cd",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%",
+      "bytes": 13248
+    }
+  }
+}
