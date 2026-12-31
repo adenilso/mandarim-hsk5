@@ -24,9 +24,11 @@ via HTTPS ou localhost. Os arquivos auxiliares são necessários para instalaç�
 - 30 minutos/dia, 7 introduções de segunda a sábado, de 1º de janeiro a 30 de setembro de 2027.
 - A ordem de introdução é pseudoaleatória dentro dos dois grupos (conhecidas no CSV e inicialmente desconhecidas). O sorteio é feito a partir de uma semente individual, salva no IndexedDB e no backup JSON, de modo que a ordem permaneça estável ao recarregar a página. Palavras já introduzidas ficam fora das filas de introdução.
 - A proporção automática é calculada a partir do CSV. São feitas revisões pendentes antes de novas introduções.
+- Na introdução de cada palavra, a pista é sempre o hanzi (Hanzi → significado ou Hanzi → pronúncia). Caso ambos os modos estejam desmarcados, será usado Hanzi → significado. Nas revisões, todas as modalidades de palavras habilitadas podem ser sorteadas.
 - Repetição espaçada por palavra: 1, 2, 4, 7, 16, 30, 30 e 30 dias entre acertos (D1/D3/D7/D14/D30/D60/D90/D120 no caso ideal).
 - Resposta com ajuda é registrada, mas não avança o ciclo. Uma falha permite uma repetição adicional no mesmo dia.
-- Exercícios de frases têm histórico independente. Testes sem gravação não alteram o histórico.
+- Exercícios de frases têm histórico independente e incluem somente palavras já introduzidas; importar uma palavra no CSV não basta. Critérios adicionais podem restringir a seleção. O filtro padrão inclui todas as introduzidas.
+- O modo teste (inclusive seleção manual de palavras) mantém apenas o placar da sessão: nenhuma avaliação do teste é gravada nem modifica a pontuação acumulada, as introduções ou o agendamento de revisões. O cronômetro fica desativado no modo teste: o tempo não entra na meta diária nem no calendário. O teste pode ser realizado mesmo depois de atingir a meta. Os tempos gravados por versões anteriores permanecem, pois não distinguem modalidades de sessão. Avaliações anteriormente gravadas por versões antigas permanecem no histórico.
 - Os estágios do sumário são exclusivos e contabilizam palavras, não cartões.
 - Backup JSON permite mesclar por identificador de tentativa e sessão, ou substituir.
 - Persistência no IndexedDB é local à origem do navegador. Faça backups periódicos.
